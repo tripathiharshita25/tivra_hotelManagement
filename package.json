@@ -1,0 +1,8 @@
+{
+  "name": "tivra-backend",
+  "version": "1.0.0",
+  "description": "TIVRA Hotel PMS backend: auth, rooms, reservations, folio/GST, night audit, housekeeping, maintenance, subscription, nearby services",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "seed": "node src/seed.js", "test": "node test.js" },
+  "engines": { "node": ">=22.13" }
+}
